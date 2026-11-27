@@ -180,7 +180,7 @@ http://127.0.0.1:5000
 
 ITSB FIND juga dapat diakses melalui alamat berikut:
 
-**Website:** https://touya05.pythonanywhere.com
+**Website:** https://itsbfind.pythonanywhere.com/
 
 ## Tim Pengembang
 
